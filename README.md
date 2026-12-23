@@ -32,3 +32,13 @@ $ echo "hello, world."
 ```
 
 <sub>Learning something new, one line at a time.</sub>
+
+---
+
+### `> github_stats`
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lokbox3461&show_icons=true&theme=transparent&hide_border=true&title_color=999999&text_color=999999&icon_color=999999)
+
+### `> language_stats`
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lokbox3461&layout=compact&theme=transparent&hide_border=true&title_color=999999&text_color=999999)
