@@ -1,16 +1,34 @@
-## Hi there 👋
+# `lokbox3461`
 
-<!--
-**lokbox3461/lokbox3461** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```bash
+$ whoami
+```
 
-Here are some ideas to get you started:
+Aspiring developer exploring the world of programming and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `> about_me`
+
+- Learning programming from scratch.
+- Interested in Linux and open-source software.
+- Exploring technology and development.
+
+### `> currently_learning`
+
+- Programming fundamentals
+- Git & GitHub
+- Linux
+
+### `> interests`
+
+- Operating systems
+- Terminal customization
+- Software development
+- Open-source projects
+
+---
+
+```bash
+$ echo "hello, world."
+```
+
+<sub>Learning something new, one line at a time.</sub>
